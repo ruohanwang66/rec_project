@@ -1,7 +1,7 @@
-# Court allocation at the Rec: what we tried, what we conclude, and why
+# Court allocation at the Rec: rules tested, conclusions, and rationale
 
 All numbers: simulated Fall demand at 1.5x observed checkouts, 200 simulated weeks, same arrivals fed to every rule.
-"vs FCFS" differences are paired by week, with 95% confidence intervals. Objective (stated up front): **maximise
+"vs FCFS" differences are paired by week, with 95% confidence intervals. The objective, stated up front, is to **maximise
 people's ability to play at all, and the useful use of courts** (utilization). Satisfaction with a specific court is
 explicitly *not* an objective.
 
@@ -15,7 +15,7 @@ explicitly *not* an objective.
 | **+LIMIT** | A 90-minute stay cap, enforced **only when someone is waiting** for the sections that group occupies. |
 
 Both central rules also know the volleyball booking schedule and keep walk-ups off the court about to be booked.
-We recommend **SMART+LIMIT**.
+The recommended rule is **SMART+LIMIT**.
 
 ## 2. What is wrong with the current mechanism (and what the simulation shows)
 
@@ -28,7 +28,7 @@ reallocate it. That causes three problems.
 2. **Holding is unlimited.** Long stays crowd out people who wait. All 6 main sections are busy for 53% of 5-9pm.
 3. **Scheduled use is not coordinated with walk-ups.** Volleyball bookings bump 5.1% of walk-up sessions, mid-game, with no warning.
 
-Not captured by the model: cartels and confrontations. We model hoarding only through real session lengths in the data
+Not captured by the model: cartels and confrontations. Hoarding enters only through real session lengths in the data
 (sessions over 4 h are trimmed), so the problem is probably **understated**.
 
 ## 3. What SMART+LIMIT improves (vs FCFS)
@@ -45,7 +45,7 @@ Not captured by the model: cartels and confrontations. We model hoarding only th
 
 Because rejection falls for every sport and every group-size bucket, the gain is not a transfer between sports.
 
-## 4. What we sacrifice
+## 4. What is sacrificed
 
 1. **Some play time for long stayers.** About 4.8 sessions a day (roughly 7% of walk-up sessions) are cut at 90 min, losing about 44 min of
    planned play each. Planned play lost rises from 312 to 440 min/day. The cost falls on people who have already had at least 90 minutes
@@ -58,15 +58,15 @@ Because rejection falls for every sport and every group-size bucket, the gain is
 
 ## 5. Why the trade-off is worth it
 
-- On our stated objective (playing at all) the new rule is better on every dimension we measure and no sport or size group loses.
+- On the stated objective (playing at all) the new rule is better on every dimension measured and no sport or size group loses.
 - The sacrifice is concentrated, bounded (90 min is already longer than the median session of about 60-85 min) and only triggered when a
   waiting group could use the court. The benefit is spread over the people who would otherwise be turned away.
 - The time-limit setting is a dial. At 60 min, 96.4% are served but 16.8% of sessions are cut short; at 120 min, 92.5% are served and 6.7% are cut short.
-  We pick 90 min as a middle point (arbitrary; the dial can be reset by the Rec).
+  90 min is used as a middle point (an arbitrary choice; the Rec can reset the dial).
 
 ## 6. What did not work, and what drives the result
 
-Our expectation (from the proposal) was that **placement** would matter most. The simulation says otherwise at realistic demand:
+The project proposal expected **placement** to matter most. The simulation shows otherwise at realistic demand:
 
 - **ZONE and SMART alone do not raise the share served** (-0.2 pp). ZONE alone raises basketball rejection (3.4% to 4.4%) and rejection of
   6+ groups (16.9% to 20.0%) by steering large groups to the Back court.
@@ -78,10 +78,10 @@ Our expectation (from the proposal) was that **placement** would matter most. Th
   - more player-hours (+3.3 vs +0.1),
   - 6 pp less peak main-court congestion (45% vs 51% of 5-9pm with all main sections busy).
 
-**Bottom line:** adopt the central rule as a *package*. The limit buys access; the placement rule reduces the collateral damage of buying it.
+**Bottom line:** the central rule should be adopted as a *package*. The limit buys access; the placement rule reduces the collateral damage of buying it.
 
-## 7. Caveats to state openly
+## 7. Caveats
 
-- Arrival level is a judgment (1.5x multiplier, checked against the owner's experience). Gains are similar in size from 1x to 3x demand.
+- Arrival level is a judgment (1.5x multiplier, checked against first-hand experience of the real Rec). Gains are similar in size from 1x to 3x demand.
 - Basketball, pickleball and volleyball group sizes are assumed. No observed outcome (waits, turn-aways) exists to validate against.
 - Compliance and strategic behaviour are assumed away; satisfaction is not measured.
