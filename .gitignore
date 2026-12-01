@@ -1,0 +1,7 @@
+# don't push the equipment xlsx files
+*.xlsx
+
+*.csv
+
+# pycache
+__pycache__/**
